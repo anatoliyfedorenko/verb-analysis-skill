@@ -1,0 +1,6 @@
+interface:
+  display_name: "Verb Analysis"
+  short_description: "Анализ русских текстов через систему глаголов"
+  default_prompt: "Используй $verb-analysis, чтобы проанализировать этот русскоязычный текст только через глаголы."
+policy:
+  allow_implicit_invocation: false
