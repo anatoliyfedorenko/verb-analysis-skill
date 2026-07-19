@@ -51,11 +51,12 @@ $verb-analysis Проанализируй файл /путь/к/тексту.txt
 ```bash
 python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
   --repo anatoliyfedorenko/verb-analysis-skill \
-  --path . \
-  --name verb-analysis
+  --path skills/verb-analysis
 ```
 
-Или установите вручную: скопируйте `SKILL.md` и каталог `agents/` в `~/.codex/skills/verb-analysis/`.
+Или установите вручную: скопируйте `skills/verb-analysis/SKILL.md` и каталог
+`skills/verb-analysis/agents/` из этого репозитория в
+`~/.codex/skills/verb-analysis/`.
 
 Новые skills становятся доступны со следующего хода Codex.
 
